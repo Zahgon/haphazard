@@ -8,11 +8,7 @@ pub(crate) struct HazPtrRecord {
 }
 
 impl HazPtrRecord {
-    pub(crate) fn reset(&self) {
-        self.ptr.store(core::ptr::null_mut(), Ordering::Release);
-    }
+    pub(crate) fn reset(&self) { panic!("STUB: not implemented") }
 
-    pub(crate) fn protect(&self, ptr: *mut u8) {
-        self.ptr.store(ptr, Ordering::Release);
-    }
+    pub(crate) fn protect(&self, ptr: *mut u8) { panic!("STUB: not implemented") }
 }
